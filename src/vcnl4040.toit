@@ -459,14 +459,14 @@ class Vcnl4040:
   static PS-AF-ON_   ::= 0b0000_1000
   static PS-AF-OFF_  ::= 0b0000_0000
 
-  static PS-TRIG-MASK_ ::= 0b0000_1000
-  static PS-TRIG-ON_   ::= 0b0000_1000
+  static PS-TRIG-MASK_ ::= 0b0000_0100
+  static PS-TRIG-ON_   ::= 0b0000_0100
 
   // Masks for the high half of the PS_CONF_3_MS register, which is called the
   // PS_MS register in the data sheet.
   static PS-WHITE-EN-MASK_ ::= 0b1000_0000_0000_0000
-  static PS-WHITE-ENABLE_  ::= 0b1000_0000_0000_0000
-  static PS-WHITE-DISABLE_ ::= 0b0000_0000_0000_0000
+  static PS-WHITE-ENABLE_  ::= 0b0000_0000_0000_0000
+  static PS-WHITE-DISABLE_ ::= 0b1000_0000_0000_0000
 
   static PS-MS-MASK_          ::= 0b0100_0000_0000_0000
   static PS-LOGIC-LEVEL-MODE  ::= 0b0100_0000_0000_0000
